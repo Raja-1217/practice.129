@@ -1,0 +1,66 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f6f8;
+}
+
+header{
+    background:#0d9488;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#14b8a6;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+}
+
+.speakers{
+    display:flex;
+    justify-content:space-around;
+    margin:40px;
+}
+
+.card{
+    background:white;
+    width:220px;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.register{
+    text-align:center;
+    padding:30px;
+}
+
+input{
+    display:block;
+    margin:10px auto;
+    padding:10px;
+    width:250px;
+}
+
+button{
+    padding:10px;
+    background:#0d9488;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+
+footer{
+    background:#0d9488;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
